@@ -1,5 +1,7 @@
 # Write your code here.
 
+# Write your code here.
+
 def hello():
     return "Hello!"
 
@@ -45,14 +47,18 @@ def grade(a, b, c):
     elif avg >= 80:
         return "B"
     elif avg >= 70:
-        return "C"
+       return "C"
     elif avg >= 60:
         return "D"
     else:
         return "F"
 
+# FIXED: must use a for loop
 def repeat(text, n):
-    return text * n
+    result = ""
+    for _ in range(n):
+        result += text
+    return result
 
 def student_scores(operation, **kwargs):
     if operation == "mean":
@@ -60,16 +66,21 @@ def student_scores(operation, **kwargs):
     if operation == "best":
         return max(kwargs, key=kwargs.get)
 
+# FIXED: always capitalize first AND last words
 def titleize(text):
     small_words = {"and", "or", "the", "in", "at", "a"}
     words = text.split()
     result = []
 
     for i, w in enumerate(words):
-        if i == 0 or w not in small_words:
+        # Always capitalize first and last words
+        if i == 0 or i == len(words) - 1:
+            result.append(w.capitalize())
+        elif w not in small_words:
             result.append(w.capitalize())
         else:
             result.append(w)
+
     return " ".join(result)
 
 def hangman(word, guess):
@@ -104,6 +115,7 @@ def pig_latin(word):
         return w[i:] + w[:i] + "ay"
 
     return " ".join(convert(w) for w in word.split())
+
 
 
 
