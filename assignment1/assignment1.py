@@ -36,9 +36,10 @@ def data_type_conversion(value, type_str):
     except:
         return f"You can't convert {value} into a {type_str}."
 
-def grade(a, b, c):
+# FIXED: now uses *args as required
+def grade(*args):
     try:
-        avg = (a + b + c) / 3
+        avg = sum(args) / len(args)
     except:
         return "Invalid data was provided."
 
@@ -47,7 +48,7 @@ def grade(a, b, c):
     elif avg >= 80:
         return "B"
     elif avg >= 70:
-       return "C"
+        return "C"
     elif avg >= 60:
         return "D"
     else:
@@ -66,9 +67,9 @@ def student_scores(operation, **kwargs):
     if operation == "best":
         return max(kwargs, key=kwargs.get)
 
-# FIXED: always capitalize first AND last words
+# FIXED: updated small words list + always capitalize first & last
 def titleize(text):
-    small_words = {"and", "or", "the", "in", "at", "a"}
+    small_words = {"a", "on", "an", "the", "of", "and", "is", "in"}
     words = text.split()
     result = []
 
@@ -104,7 +105,7 @@ def pig_latin(word):
         if w.startswith("qu"):
             return w[2:] + "quay"
 
-        # consonant + "qu" (square → aresquay)
+        # consonant + "qu"
         if len(w) > 2 and w[1:3] == "qu":
             return w[3:] + w[:3] + "ay"
 
@@ -115,7 +116,6 @@ def pig_latin(word):
         return w[i:] + w[:i] + "ay"
 
     return " ".join(convert(w) for w in word.split())
-
 
 
 
