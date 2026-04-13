@@ -1,0 +1,3 @@
+i learned python today
+I practiced Python today.
+done for now

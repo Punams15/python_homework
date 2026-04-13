@@ -1,0 +1,22 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-8.1.1, pluggy-1.6.0 -- C:\Users\Shrpo\python_homework\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\shrpo\python_homework\assignment2
+collecting ... collected 14 items
+
+assignment2-test.py::test_read_employees PASSED                          [  7%]
+assignment2-test.py::test_column_name PASSED                             [ 14%]
+assignment2-test.py::test_first_name PASSED                              [ 21%]
+assignment2-test.py::test_employee_find PASSED                           [ 28%]
+assignment2-test.py::test_employee_find_2 PASSED                         [ 35%]
+assignment2-test.py::test_sort_by_last_name PASSED                       [ 42%]
+assignment2-test.py::test_employee_dict PASSED                           [ 50%]
+assignment2-test.py::test_all_employees_dict PASSED                      [ 57%]
+assignment2-test.py::test_get_this_value PASSED                          [ 64%]
+assignment2-test.py::test_set_that_secret PASSED                         [ 71%]
+assignment2-test.py::test_read_minutes PASSED                            [ 78%]
+assignment2-test.py::test_create_minutes_set PASSED                      [ 85%]
+assignment2-test.py::test_create_minutes_list PASSED                     [ 92%]
+assignment2-test.py::test_write_sorted_list PASSED                       [100%]
+
+============================= 14 passed in 0.02s ==============================
